@@ -11,11 +11,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 14:29+0000\n"
+"POT-Creation-Date: 2026-12-01 09:01+0000\n"
 "PO-Revision-Date: 2020-11-02 16:11+0000\n"
 "Last-Translator: Daisuke INOUE, 2026\n"
-"Language-Team: Japanese (Japan) (https://app.transifex.com/infotelGLPI/"
-"teams/50826/ja_JP/)\n"
+"Language-Team: Japanese (Japan) (https://app.transifex.com/infotelGLPI/teams/"
+"50826/ja_JP/)\n"
 "Language: ja_JP\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -42,16 +42,16 @@ msgstr "%1$s が終了情報を更新"
 msgid "%s duplicates deleted"
 msgstr "%s 件の重複を削除しました"
 
-#: templates/closeticket_form.html.twig:63
+#: ⁨standard input⁩:63
 msgctxt "button"
 msgid "Add"
 msgstr "追加"
 
-#: templates/config.html.twig:159
+#: ⁨standard input⁩:159
 msgid "Add a followup on immediate ticket closing"
 msgstr "チケットの終了直後に回答を追加する"
 
-#: templates/config.html.twig:117
+#: ⁨standard input⁩:117
 msgid "Add followup when waiting date is reached"
 msgstr "再開日になったら回答を追加する"
 
@@ -59,25 +59,25 @@ msgstr "再開日になったら回答を追加する"
 msgid "Adding a justification of urgency"
 msgstr "緊急性に正当性を追加"
 
-#: templates/config.html.twig:103
+#: ⁨standard input⁩:103
 msgid "Check by default to put the ticket on waiting when adding a follow-up"
 msgstr "「回答を追加したらチケットを保留にする」を標準にする場合はチェック"
 
-#: templates/config.html.twig:110
+#: ⁨standard input⁩:110
 msgid "Check by default to put the ticket on waiting when adding a task"
 msgstr "「タスクを追加したらチケットを保留にする」を標準にする場合はチェック"
 
-#: src/CloseTicket.php:133 src/CloseTicket.php:140 src/CloseTicket.php:185
-#: hook.php:289 hook.php:296 hook.php:303 hook.php:310
-#: templates/config.html.twig:152 templates/closeticket_form.html.twig:33
+#: hook.php:289 hook.php:296 hook.php:303 hook.php:310 src/CloseTicket.php:133
+#: src/CloseTicket.php:140 src/CloseTicket.php:185 ⁨standard input⁩:33
+#: ⁨standard input⁩:152
 msgid "Close ticket informations"
 msgstr "チケット終了情報"
 
-#: templates/closeticket_form.html.twig:47
+#: ⁨standard input⁩:47
 msgid "Comments"
 msgstr "コメント"
 
-#: templates/config.html.twig:99
+#: ⁨standard input⁩:99
 msgid "Default values"
 msgstr ""
 
@@ -86,12 +86,11 @@ msgid "Document"
 msgid_plural "Documents"
 msgstr[0] ""
 
-#: src/Solution.php:292 templates/closeticket_solution_form.html.twig:58
-#: templates/solution_duration.html.twig:30
+#: src/Solution.php:292 ⁨standard input⁩:58 ⁨standard input⁩:30
 msgid "Duration"
 msgstr "期間"
 
-#: templates/solution_mandatory_warning.html.twig:35
+#: ⁨standard input⁩:35
 msgid "Duration is mandatory"
 msgstr "期間は必須です"
 
@@ -103,15 +102,15 @@ msgstr "準備チケットの終了"
 msgid "Hide task duration in tickets (display only)"
 msgstr ""
 
-#: src/UrgencyTicket.php:79 templates/urgencyticket_form.html.twig:33
+#: src/UrgencyTicket.php:79 ⁨standard input⁩:33
 msgid "Justification"
 msgstr "正当性"
 
-#: templates/config.html.twig:196
+#: ⁨standard input⁩:196
 msgid "Mandatory 'Duration' field"
 msgstr "「期間」を必須に"
 
-#: src/CloseTicket.php:232 src/Solution.php:288 templates/config.html.twig:66
+#: src/Solution.php:288 src/CloseTicket.php:232 ⁨standard input⁩:66
 msgid "Mandatory field"
 msgid_plural "Mandatory fields"
 msgstr[0] ""
@@ -120,12 +119,11 @@ msgstr[0] ""
 msgid "More ticket"
 msgstr "チケット拡張"
 
-#: templates/plugin_not_active.html.twig:29
+#: ⁨standard input⁩:29
 msgid "Please activate the plugin"
 msgstr "プラグインを有効にしてください"
 
-#: src/WaitingTicket.php:163 src/WaitingTicket.php:481
-#: templates/waitingticket_form.html.twig:66
+#: src/WaitingTicket.php:163 src/WaitingTicket.php:481 ⁨standard input⁩:66
 msgid "Postponement date"
 msgstr "再開予定日"
 
@@ -133,16 +131,15 @@ msgstr "再開予定日"
 msgid "Postponement date is inferior of today's date"
 msgstr "再開予定日は現在日付より未来に設定してください"
 
-#: templates/config.html.twig:77
+#: ⁨standard input⁩:77
 msgid "Postponement date is mandatory"
 msgstr "再開予定日は必須"
 
-#: src/WaitingTicket.php:167 src/WaitingTicket.php:476
-#: templates/waitingticket_form.html.twig:53
+#: src/WaitingTicket.php:167 src/WaitingTicket.php:476 ⁨standard input⁩:53
 msgid "Reason"
 msgstr "理由"
 
-#: templates/profile.html.twig:34 templates/config.html.twig:279
+#: ⁨standard input⁩:279 ⁨standard input⁩:34
 msgctxt "button"
 msgid "Save"
 msgstr "保存"
@@ -151,11 +148,11 @@ msgstr "保存"
 msgid "Solution description"
 msgstr "解決情報"
 
-#: templates/config.html.twig:145
+#: ⁨standard input⁩:145
 msgid "Solution type is mandatory"
 msgstr "解決の型は必須"
 
-#: templates/config.html.twig:166
+#: ⁨standard input⁩:166
 msgid "Status used to display solution block"
 msgstr "解決ブロックを表示するのに利用する状態"
 
@@ -171,39 +168,39 @@ msgstr "実再開日"
 msgid "Ticket cannot be closed"
 msgstr "チケットを終了できません"
 
-#: src/UrgencyTicket.php:107 src/WaitingTicket.php:212
+#: src/WaitingTicket.php:212 src/UrgencyTicket.php:107
 msgid "Ticket cannot be saved"
 msgstr "チケットを保存できません"
 
-#: templates/config.html.twig:128
+#: ⁨standard input⁩:128
 msgid "Ticket solution and close"
 msgstr "チケットの解決と終了"
 
-#: templates/config.html.twig:208
+#: ⁨standard input⁩:208
 msgid "Ticket urgency"
 msgstr "チケットの緊急性"
 
-#: templates/config.html.twig:52
+#: ⁨standard input⁩:52
 msgid "Ticket waiting"
 msgstr "保留チケット"
 
-#: templates/config.html.twig:239
+#: ⁨standard input⁩:239
 msgid "Update ticket status"
 msgstr "チケットの状態を更新"
 
-#: templates/config.html.twig:261
+#: ⁨standard input⁩:261
 msgid "Update ticket status to pending after a technician adds a follow up"
 msgstr "技術者が回答を追加したら、チケットの状態を保留にする"
 
-#: templates/config.html.twig:268
+#: ⁨standard input⁩:268
 msgid "Update ticket status to pending after a technician adds a task"
 msgstr "技術者がタスクを追加したら、チケットの状態を保留にする"
 
-#: templates/config.html.twig:247
+#: ⁨standard input⁩:247
 msgid "Update ticket status to processing after add document"
 msgstr "文書を追加したら、チケットの状態を対応中にする"
 
-#: templates/config.html.twig:254
+#: ⁨standard input⁩:254
 msgid "Update ticket status to processing after approval"
 msgstr "承認を受けたら、チケットの状態を対応中にする"
 
@@ -211,7 +208,7 @@ msgstr "承認を受けたら、チケットの状態を対応中にする"
 msgid "Updated by a user"
 msgstr "ユーザーが更新"
 
-#: templates/config.html.twig:226
+#: ⁨standard input⁩:226
 msgid "Urgency impacted justification for the field"
 msgstr "緊急性が項目の正当性に影響"
 
@@ -219,27 +216,27 @@ msgstr "緊急性が項目の正当性に影響"
 msgid "Urgency ticket cannot be saved"
 msgstr "チケットの緊急性を保存できません"
 
-#: templates/config.html.twig:216
+#: ⁨standard input⁩:216
 msgid "Use a justification of the urgency field"
 msgstr "緊急性項目で正当性を利用する"
 
-#: templates/config.html.twig:136
+#: ⁨standard input⁩:136
 msgid "Use solution process"
 msgstr "解決処理を利用する"
 
-#: templates/config.html.twig:187
+#: ⁨standard input⁩:187
 msgid "Use the 'Duration' field in the add solution interface"
 msgstr "解決の追加画面で「期間」項目を利用する"
 
-#: templates/config.html.twig:60
+#: ⁨standard input⁩:60
 msgid "Use waiting process"
 msgstr "保留処理を利用する"
 
-#: templates/config.html.twig:85
+#: ⁨standard input⁩:85
 msgid "Use waiting types"
 msgstr ""
 
-#: templates/config.html.twig:70
+#: ⁨standard input⁩:70
 msgid "Waiting reason is mandatory"
 msgstr "保留理由は必須"
 
@@ -256,20 +253,20 @@ msgstr "保留チケットを保存できません"
 msgid "Waiting ticket exceedeed"
 msgstr "チケットの保留を延長"
 
-#: src/WaitingType.php:50 templates/config.html.twig:81
+#: src/WaitingType.php:50 ⁨standard input⁩:81
 msgid "Waiting type"
 msgid_plural "Waiting types"
 msgstr[0] "保留型"
 
-#: templates/config.html.twig:94
+#: ⁨standard input⁩:94
 msgid "Waiting type is mandatory"
 msgstr ""
 
-#: templates/solution_mandatory_warning.html.twig:34
+#: ⁨standard input⁩:34
 msgid "Warning"
 msgstr "警告"
 
-#: templates/closeticket_form.html.twig:37
+#: ⁨standard input⁩:37
 msgid "Writer"
 msgstr "投稿者"
 

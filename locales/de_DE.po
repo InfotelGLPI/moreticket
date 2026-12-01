@@ -11,11 +11,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GLPI - MoreTicket plugin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-05 14:29+0000\n"
+"POT-Creation-Date: 2026-12-01 09:01+0000\n"
 "PO-Revision-Date: 2020-11-02 16:11+0000\n"
 "Last-Translator: Michael Schieferer, 2023\n"
-"Language-Team: German (Germany) (https://app.transifex.com/infotelGLPI/"
-"teams/50826/de_DE/)\n"
+"Language-Team: German (Germany) (https://app.transifex.com/infotelGLPI/teams/"
+"50826/de_DE/)\n"
 "Language: de_DE\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -42,16 +42,16 @@ msgstr "%1$s aktualisierte Infos zum Schließen"
 msgid "%s duplicates deleted"
 msgstr ""
 
-#: templates/closeticket_form.html.twig:63
+#: ⁨standard input⁩:63
 msgctxt "button"
 msgid "Add"
 msgstr ""
 
-#: templates/config.html.twig:159
+#: ⁨standard input⁩:159
 msgid "Add a followup on immediate ticket closing"
 msgstr "Ein Followup erstellen bei unmittelbarem Ticketabschluss"
 
-#: templates/config.html.twig:117
+#: ⁨standard input⁩:117
 msgid "Add followup when waiting date is reached"
 msgstr "Nachricht senden, wenn das Wartedatum erreicht ist"
 
@@ -59,25 +59,25 @@ msgstr "Nachricht senden, wenn das Wartedatum erreicht ist"
 msgid "Adding a justification of urgency"
 msgstr "Begründung der Dringlichkeit hinzufügen"
 
-#: templates/config.html.twig:103
+#: ⁨standard input⁩:103
 msgid "Check by default to put the ticket on waiting when adding a follow-up"
 msgstr ""
 
-#: templates/config.html.twig:110
+#: ⁨standard input⁩:110
 msgid "Check by default to put the ticket on waiting when adding a task"
 msgstr ""
 
-#: src/CloseTicket.php:133 src/CloseTicket.php:140 src/CloseTicket.php:185
-#: hook.php:289 hook.php:296 hook.php:303 hook.php:310
-#: templates/config.html.twig:152 templates/closeticket_form.html.twig:33
+#: hook.php:289 hook.php:296 hook.php:303 hook.php:310 src/CloseTicket.php:133
+#: src/CloseTicket.php:140 src/CloseTicket.php:185 ⁨standard input⁩:33
+#: ⁨standard input⁩:152
 msgid "Close ticket informations"
 msgstr "Ticket-Infos schließen"
 
-#: templates/closeticket_form.html.twig:47
+#: ⁨standard input⁩:47
 msgid "Comments"
 msgstr ""
 
-#: templates/config.html.twig:99
+#: ⁨standard input⁩:99
 msgid "Default values"
 msgstr ""
 
@@ -87,12 +87,11 @@ msgid_plural "Documents"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/Solution.php:292 templates/closeticket_solution_form.html.twig:58
-#: templates/solution_duration.html.twig:30
+#: src/Solution.php:292 ⁨standard input⁩:58 ⁨standard input⁩:30
 msgid "Duration"
 msgstr ""
 
-#: templates/solution_mandatory_warning.html.twig:35
+#: ⁨standard input⁩:35
 msgid "Duration is mandatory"
 msgstr ""
 
@@ -104,15 +103,15 @@ msgstr "Ende des Standby-Tickets"
 msgid "Hide task duration in tickets (display only)"
 msgstr ""
 
-#: src/UrgencyTicket.php:79 templates/urgencyticket_form.html.twig:33
+#: src/UrgencyTicket.php:79 ⁨standard input⁩:33
 msgid "Justification"
 msgstr "Begründung"
 
-#: templates/config.html.twig:196
+#: ⁨standard input⁩:196
 msgid "Mandatory 'Duration' field"
 msgstr "Feld 'Dauer' als Pflichtfeld"
 
-#: src/CloseTicket.php:232 src/Solution.php:288 templates/config.html.twig:66
+#: src/Solution.php:288 src/CloseTicket.php:232 ⁨standard input⁩:66
 msgid "Mandatory field"
 msgid_plural "Mandatory fields"
 msgstr[0] ""
@@ -122,12 +121,11 @@ msgstr[1] ""
 msgid "More ticket"
 msgstr "More Ticket"
 
-#: templates/plugin_not_active.html.twig:29
+#: ⁨standard input⁩:29
 msgid "Please activate the plugin"
 msgstr "Bitte das Plugin aktivieren"
 
-#: src/WaitingTicket.php:163 src/WaitingTicket.php:481
-#: templates/waitingticket_form.html.twig:66
+#: src/WaitingTicket.php:163 src/WaitingTicket.php:481 ⁨standard input⁩:66
 msgid "Postponement date"
 msgstr "Verschiebungsdatum"
 
@@ -135,16 +133,15 @@ msgstr "Verschiebungsdatum"
 msgid "Postponement date is inferior of today's date"
 msgstr "Verschiebungsdatum liegt vor dem heutigen Datum"
 
-#: templates/config.html.twig:77
+#: ⁨standard input⁩:77
 msgid "Postponement date is mandatory"
 msgstr "Verschiebungsdatum ist verpflichtend"
 
-#: src/WaitingTicket.php:167 src/WaitingTicket.php:476
-#: templates/waitingticket_form.html.twig:53
+#: src/WaitingTicket.php:167 src/WaitingTicket.php:476 ⁨standard input⁩:53
 msgid "Reason"
 msgstr "Grund"
 
-#: templates/profile.html.twig:34 templates/config.html.twig:279
+#: ⁨standard input⁩:279 ⁨standard input⁩:34
 msgctxt "button"
 msgid "Save"
 msgstr ""
@@ -153,11 +150,11 @@ msgstr ""
 msgid "Solution description"
 msgstr "Beschreibung der Lösung"
 
-#: templates/config.html.twig:145
+#: ⁨standard input⁩:145
 msgid "Solution type is mandatory"
 msgstr "Lösungstyp ist verpflichtend"
 
-#: templates/config.html.twig:166
+#: ⁨standard input⁩:166
 msgid "Status used to display solution block"
 msgstr "Verwendeter Status zur Anzeige im Lösungsblock"
 
@@ -173,40 +170,40 @@ msgstr "Ende der Ticketsperrung"
 msgid "Ticket cannot be closed"
 msgstr "Ticket kann nicht geschlossen werden"
 
-#: src/UrgencyTicket.php:107 src/WaitingTicket.php:212
+#: src/WaitingTicket.php:212 src/UrgencyTicket.php:107
 msgid "Ticket cannot be saved"
 msgstr "Ticket kann nicht gespeichert werden"
 
-#: templates/config.html.twig:128
+#: ⁨standard input⁩:128
 msgid "Ticket solution and close"
 msgstr ""
 
-#: templates/config.html.twig:208
+#: ⁨standard input⁩:208
 msgid "Ticket urgency"
 msgstr "Ticket-Dringlichkeit"
 
-#: templates/config.html.twig:52
+#: ⁨standard input⁩:52
 msgid "Ticket waiting"
 msgstr "Ticket in Warteposition"
 
-#: templates/config.html.twig:239
+#: ⁨standard input⁩:239
 msgid "Update ticket status"
 msgstr "Ticket-Status aktualisieren"
 
-#: templates/config.html.twig:261
+#: ⁨standard input⁩:261
 msgid "Update ticket status to pending after a technician adds a follow up"
 msgstr ""
 
-#: templates/config.html.twig:268
+#: ⁨standard input⁩:268
 msgid "Update ticket status to pending after a technician adds a task"
 msgstr ""
 
-#: templates/config.html.twig:247
+#: ⁨standard input⁩:247
 msgid "Update ticket status to processing after add document"
 msgstr ""
 "Ticket-Status auf 'in Arbeit' setzen, wenn ein Dokument angehängt wurde"
 
-#: templates/config.html.twig:254
+#: ⁨standard input⁩:254
 msgid "Update ticket status to processing after approval"
 msgstr "Ticket-Status nach Freigabe auf 'in Arbeit' setzen"
 
@@ -214,7 +211,7 @@ msgstr "Ticket-Status nach Freigabe auf 'in Arbeit' setzen"
 msgid "Updated by a user"
 msgstr "Von Anwender aktualisiert"
 
-#: templates/config.html.twig:226
+#: ⁨standard input⁩:226
 msgid "Urgency impacted justification for the field"
 msgstr "Dringlichkeit beeinflusst die Begründung für das Feld"
 
@@ -222,27 +219,27 @@ msgstr "Dringlichkeit beeinflusst die Begründung für das Feld"
 msgid "Urgency ticket cannot be saved"
 msgstr "Dringliches Ticket kann nicht gespeichert werden"
 
-#: templates/config.html.twig:216
+#: ⁨standard input⁩:216
 msgid "Use a justification of the urgency field"
 msgstr "Verwendete eine Erläuterung für die Dringlichkeit"
 
-#: templates/config.html.twig:136
+#: ⁨standard input⁩:136
 msgid "Use solution process"
 msgstr "Verwende Lösungs-Prozess"
 
-#: templates/config.html.twig:187
+#: ⁨standard input⁩:187
 msgid "Use the 'Duration' field in the add solution interface"
 msgstr "Verwende das Feld 'Dauer' beim Eintragen einer Lösung"
 
-#: templates/config.html.twig:60
+#: ⁨standard input⁩:60
 msgid "Use waiting process"
 msgstr "Nutze den Warteprozess"
 
-#: templates/config.html.twig:85
+#: ⁨standard input⁩:85
 msgid "Use waiting types"
 msgstr ""
 
-#: templates/config.html.twig:70
+#: ⁨standard input⁩:70
 msgid "Waiting reason is mandatory"
 msgstr "Wartegrund ist verpflichtend"
 
@@ -260,21 +257,21 @@ msgstr "Wartezeit kann nicht gespeichert werden"
 msgid "Waiting ticket exceedeed"
 msgstr "Warteticket überschritten"
 
-#: src/WaitingType.php:50 templates/config.html.twig:81
+#: src/WaitingType.php:50 ⁨standard input⁩:81
 msgid "Waiting type"
 msgid_plural "Waiting types"
 msgstr[0] "Wartetyp"
 msgstr[1] "Wartetypen"
 
-#: templates/config.html.twig:94
+#: ⁨standard input⁩:94
 msgid "Waiting type is mandatory"
 msgstr ""
 
-#: templates/solution_mandatory_warning.html.twig:34
+#: ⁨standard input⁩:34
 msgid "Warning"
 msgstr ""
 
-#: templates/closeticket_form.html.twig:37
+#: ⁨standard input⁩:37
 msgid "Writer"
 msgstr ""
 
