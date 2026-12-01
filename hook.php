@@ -361,7 +361,6 @@ function plugin_moreticket_pre_item_form($params)
 
 function plugin_moreticket_post_item_form($params)
 {
-    global $DB;
     $item = $params['item'];
     $config = new Config();
     $waitingTicket = new WaitingTicket();
@@ -390,41 +389,11 @@ function plugin_moreticket_post_item_form($params)
                 $waitingTicket->addFormWaitingBlock($item->fields['tickets_id'], $item->getType());
             }
 
-            // automatically click task's set ticket to waiting status switch
-            if (($config->fields['waiting_by_default_task'] ?? 0) && Session::haveRight(\Ticket::$rightname, \Ticket::OWN)) {
-                // current() returns null on an empty result set, and the chained offset on
-                // that null read a warning instead of a layout. Keep the row, then the value.
-                $user_row           = $DB->request([
-                    'SELECT' => 'timeline_action_btn_layout',
-                    'FROM' => 'glpi_users',
-                    'WHERE' => [
-                        'id' => Session::getLoginUserID(),
-                    ],
-                ])->current();
-                $actionButtonLayout = $user_row['timeline_action_btn_layout'] ?? null;
-                if ($actionButtonLayout === null) {
-                    $config_row         = $DB->request([
-                        'SELECT' => 'value',
-                        'FROM' => 'glpi_configs',
-                        'WHERE' => [
-                            'name' => 'timeline_action_btn_layout',
-                        ],
-                    ])->current();
-                    $actionButtonLayout = $config_row['value'] ?? 0;
-                }
-                $element = 'a';
-                if ($actionButtonLayout == 1) {
-                    $element = 'button';
-                }
-                echo Html::scriptBlock(
-                    "$(document).ready(function() {
-                            let buttonTask = document.getElementById('itil-footer').querySelector('" . $element . "[data-bs-target=\"#new-TicketTask-block\"]');
-                            buttonTask.addEventListener('click', (e) => {
-                                let inputs = document.getElementById('new-itilobject-form').querySelectorAll('[id^=\"enable-pending-reasons\"]');
-                                if (!inputs[1].checked) inputs[1].click();
-                            })
-                        })",
-                );
+            // new task: check its "set the ticket to waiting" switch
+            if ($item->isNewItem()
+                && ($config->fields['waiting_by_default_task'] ?? 0)
+                && Session::haveRight(\Ticket::$rightname, \Ticket::OWN)) {
+                echo plugin_moreticket_check_pending_by_default('new-TicketTask-block');
             }
             break;
         case 'ITILFollowup':
@@ -434,21 +403,61 @@ function plugin_moreticket_post_item_form($params)
                     $waitingTicket->addFormWaitingBlock($item->fields['items_id'], $item->getType());
                 }
 
-                // automatically click follow up set ticket to waiting status switch
-                if (strpos($_SERVER['REQUEST_URI'] ?? '', "ticket.form.php") !== false) {
-                    if (($config->fields['waiting_by_default_followup'] ?? 0) && Session::haveRight(\Ticket::$rightname, \Ticket::OWN)) {
-                        echo Html::scriptBlock(
-                            "$(document).ready(function() {
-                            let buttonFollowup = document.getElementById('itil-footer').querySelector(\"button[data-bs-target='#new-ITILFollowup-block']\");
-                            buttonFollowup.addEventListener('click', e => {
-                                let input = document.getElementById('new-itilobject-form').querySelector('[id^=\"enable-pending-reasons\"]');
-                                if (!input.checked) input.click();
-                            })
-                        });",
-                        );
-                    }
+                // new follow-up: check its "set the ticket to waiting" switch
+                if ($item->isNewItem()
+                    && ($config->fields['waiting_by_default_followup'] ?? 0)
+                    && Session::haveRight(\Ticket::$rightname, \Ticket::OWN)) {
+                    echo plugin_moreticket_check_pending_by_default('new-ITILFollowup-block');
                 }
             }
             break;
     }
+}
+
+/**
+ * Script checking the "set the ticket to waiting" switch of the new follow-up or new task form of
+ * the ticket timeline, each time this form opens (options "waiting_by_default_followup" and
+ * "waiting_by_default_task").
+ *
+ * The form is either in the page, or loaded on its first opening by /ajax/timeline.php since
+ * GLPI 11.0.9: this script then comes with it, while its block is already opening. The core script
+ * opening the pending reason fields when the switch changes is a module, which may not have run
+ * yet on the first opening: these fields are then opened here. As in the core, a follow-up which
+ * reopens the ticket is not put on waiting.
+ *
+ * @param string $block_id id of the block of the new form in the timeline
+ *
+ * @return string
+ */
+function plugin_moreticket_check_pending_by_default(string $block_id): string
+{
+    $script = <<<'JS'
+        (() => {
+            const block = document.getElementById('%s');
+            if (block === null) {
+                return;
+            }
+            const check = () => {
+                const input = block.querySelector('[id^="enable-pending-reasons"]');
+                if (input === null || input.checked || block.querySelector('input[name="add_reopen"]') !== null) {
+                    return;
+                }
+                input.click();
+                const setup = document.getElementById(input.id.replace('enable-pending-reasons-', 'pending-reasons-setup-'));
+                if (input.checked && setup !== null && !setup.classList.contains('show') && !setup.classList.contains('collapsing')) {
+                    bootstrap.Collapse.getOrCreateInstance(setup, {toggle: false}).show();
+                }
+            };
+            block.addEventListener('show.bs.collapse', (event) => {
+                if (event.target === block) {
+                    setTimeout(check);
+                }
+            });
+            if (block.classList.contains('show') || block.classList.contains('collapsing')) {
+                setTimeout(check);
+            }
+        })();
+        JS;
+
+    return Html::scriptBlock(sprintf($script, $block_id));
 }

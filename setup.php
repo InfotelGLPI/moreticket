@@ -150,6 +150,9 @@ function plugin_version_moreticket()
         'author' => "<a href='https://blogglpi.infotel.com'>Infotel</a>, Xavier CAILLAUD",
         'homepage' => "https://github.com/InfotelGLPI/moreticket",
         'license' => 'GPLv3+',
+        // No inline event handler, javascript: URL nor script without nonce: the plugin works
+        // under the Content Security Policy of GLPI
+        'csp_compliant' => true,
         'requirements' => [
             'glpi' => [
                 'min' => '11.0.99',
