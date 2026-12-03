@@ -25,55 +25,73 @@
  # --------------------------------------------------------------------------
  #}
 
-<div class="spaced" id="{{ block_id }}">
-    {% if with_break %}<br>{% endif %}
-    <table id="cl_menu">
-        {% if use_waitingtype %}
-            <tr{% if row_class %} class="{{ row_class }}"{% endif %}>
-                <td>
-                    {{ waitingtype_label }}
-                </td>
-                <td>
-                    {% if canedit %}
-                        {% if waitingtype_mandatory %}&nbsp;:&nbsp;<span class="text-danger">*</span>&nbsp;{% endif %}
-                        {{ waitingtype_itemtype|itemtype_dropdown({
-                            'name': 'plugin_moreticket_waitingtypes_id',
-                            'value': waitingtype_value,
-                            'rand': waitingtype_rand,
-                            'width': '100%',
-                        }) }}
-                    {% else %}
-                        {{ waitingtype_name }}
-                    {% endif %}
-                </td>
-            </tr>
+{% import 'components/form/fields_macros.html.twig' as fields %}
+{% import 'components/form/basic_inputs_macros.html.twig' as inputs %}
+
+{% set field_options = {
+    'full_width': true,
+    'center': not canedit,
+} %}
+
+<div class="row m-0 p-0" id="{{ block_id }}">
+    {% if use_waitingtype %}
+        {% if canedit %}
+            {% set waitingtype_field = waitingtype_itemtype|itemtype_dropdown({
+                'name': 'plugin_moreticket_waitingtypes_id',
+                'value': waitingtype_value,
+                'rand': waitingtype_rand,
+                'width': '100%',
+            }) %}
+        {% else %}
+            {% set waitingtype_field = waitingtype_name|e %}
         {% endif %}
-        <tr{% if row_class %} class="{{ row_class }}"{% endif %}>
-            <td>
-                {{ __('Reason', 'moreticket') }}
-            </td>
-            <td>
-                {% if canedit %}
-                    {% if reason_mandatory %}&nbsp;:&nbsp;<span class="text-danger">*</span>&nbsp;{% endif %}
-                    {{ reason_input|raw }}
-                {% else %}
-                    {{ reason_value }}
-                {% endif %}
-            </td>
-        </tr>
-        <tr{% if row_class %} class="{{ row_class }}"{% endif %}>
-            <td>
-                {{ __('Postponement date', 'moreticket') }}
-            </td>
-            <td>
-                {% if canedit %}
-                    {% if date_mandatory %}&nbsp;:&nbsp;<span class="text-danger">*</span>&nbsp;{% endif %}
-                    {{ date_field|raw }}
-                {% else %}
-                    {{ date_value }}
-                {% endif %}
-            </td>
-        </tr>
-    </table>
+        {{ fields.field(
+            'plugin_moreticket_waitingtypes_id',
+            waitingtype_field,
+            waitingtype_label,
+            field_options|merge({
+                'id': 'dropdown_plugin_moreticket_waitingtypes_id' ~ waitingtype_rand,
+                'required': canedit and waitingtype_mandatory,
+            })
+        ) }}
+    {% endif %}
+
+    {% set reason_rand = random() %}
+    {% if canedit %}
+        {% set reason_field %}
+            <input type="text" class="form-control" name="reason"
+                   id="moreticket_reason_{{ reason_rand }}" value="{{ reason_value }}">
+        {% endset %}
+    {% else %}
+        {% set reason_field = reason_value|e %}
+    {% endif %}
+    {{ fields.field(
+        'reason',
+        reason_field,
+        __('Reason', 'moreticket'),
+        field_options|merge({
+            'id': 'moreticket_reason_' ~ reason_rand,
+            'required': canedit and reason_mandatory,
+        })
+    ) }}
+
+    {% set date_rand = random() %}
+    {% if canedit %}
+        {% set date_field = inputs.datetime('date_report', date_report, {
+            'rand': date_rand,
+            'maybeempty': false,
+        }) %}
+    {% else %}
+        {% set date_field = date_value|e %}
+    {% endif %}
+    {{ fields.field(
+        'date_report',
+        date_field,
+        __('Postponement date', 'moreticket'),
+        field_options|merge({
+            'id': 'date_report_' ~ date_rand ~ '_input',
+            'required': canedit and date_mandatory,
+        })
+    ) }}
 </div>
 {{ position_script|raw }}

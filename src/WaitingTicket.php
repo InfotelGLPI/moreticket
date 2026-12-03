@@ -275,28 +275,16 @@ class WaitingTicket extends CommonDBTM
         // canCreate(), that is UPDATE (see the class contract at the top of this file).
         // Rendering the inputs to a reader promised a write the sink refuses.
         $canedit    = self::canCreate();
-        $date_field = '';
-
-        if ($canedit) {
-            // The date field echoes its markup directly: capture it into an HTML slot.
-            ob_start();
-            Html::showDateTimeField("date_report", ['value'      => $this->fields['date_report'],
-                'maybeempty' => false]);
-            $date_field = ob_get_clean();
-        }
 
         TemplateRenderer::getInstance()->display('@moreticket/waitingticket_form.html.twig', [
             'block_id'         => 'moreticket_waiting_ticket',
-            'with_break'       => false,
-            'row_class'        => '',
             'canedit'          => $canedit,
             'reason_mandatory' => $config->mandatoryWaitingReason() == true,
             'reason_value'     => $this->fields['reason'],
-            'reason_input'     => $canedit ? Html::input('reason', ['value' => $this->fields['reason'], 'size' => 20]) : '',
             'date_mandatory'   => $config->mandatoryReportDate() == true,
             ...self::getWaitingTypeFormData($config, $this->fields),
             'date_value'       => Html::convDateTime($this->fields['date_report']),
-            'date_field'       => $date_field,
+            'date_report'      => $this->fields['date_report'],
             'position_script'  => '',
         ]);
     }
@@ -356,17 +344,10 @@ class WaitingTicket extends CommonDBTM
         // canCreate(), that is UPDATE (see the class contract at the top of this file).
         // Rendering the inputs to a reader promised a write the sink refuses.
         $canedit    = self::canCreate();
-        $date_field = '';
-
-        if ($canedit) {
-            // The date field echoes its markup directly: capture it into an HTML slot.
-            ob_start();
-            Html::showDateTimeField("date_report", ['value'      => $this->fields['date_report'],
-                'maybeempty' => false]);
-            $date_field = ob_get_clean();
-        }
 
         // Position the block with javascript and toggle its display on the pending switch.
+        // The block is a flex `row` (see the template): showing it removes the inline
+        // `display` instead of forcing `block`.
         $position_script = Html::scriptBlock(
             "$(document).ready(function() {
            let switch_pending = $('input[type=\"checkbox\"][name=\"pending\"]:$position');
@@ -377,22 +358,14 @@ class WaitingTicket extends CommonDBTM
                         $('$blockSelector').css({'display': 'none'});
 
                         if (switch_pending.is(':checked') === true) {
-                            $('$blockSelector').css({
-                                    'display': 'block',
-                                    'clear': 'both',
-                                    'text-align': 'center'
-                                });
+                            $('$blockSelector').css({'display': ''});
                         } else {
                             $('$blockSelector').css({'display': 'none'});
                         }
 
                         switch_pending.change(function () {
                             if (switch_pending.is(':checked') === true) {
-                                $('$blockSelector').css({
-                                        'display': 'block',
-                                        'clear': 'both',
-                                        'text-align': 'center'
-                                });
+                                $('$blockSelector').css({'display': ''});
                             } else {
                                 $('$blockSelector').css({'display': 'none'});
                             }
@@ -403,16 +376,13 @@ class WaitingTicket extends CommonDBTM
 
         TemplateRenderer::getInstance()->display('@moreticket/waitingticket_form.html.twig', [
             'block_id'         => $blockId,
-            'with_break'       => true,
-            'row_class'        => 'tab_bg_1',
             'canedit'          => $canedit,
             'reason_mandatory' => $config->mandatoryWaitingReason() == true,
             'reason_value'     => $this->fields['reason'],
-            'reason_input'     => $canedit ? Html::input('reason', ['value' => $this->fields['reason'], 'size' => 20]) : '',
             'date_mandatory'   => $config->mandatoryReportDate() == true,
             ...self::getWaitingTypeFormData($config, $this->fields),
             'date_value'       => Html::convDateTime($this->fields['date_report']),
-            'date_field'       => $date_field,
+            'date_report'      => $this->fields['date_report'],
             'position_script'  => $position_script,
         ]);
     }
