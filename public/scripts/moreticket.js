@@ -98,12 +98,13 @@
 
                             if (status_bloc !== undefined) {
                                 status_bloc.parent().append(requester);
+                                $("#moreticket_waiting_ticket").insertAfter(status_bloc.closest('.form-field'));
 
                                 // ON DISPLAY : Display or hide waiting type
                                 if ($("#moreticket_waiting_ticket") != undefined && $("#moreticket_close_ticket") != undefined) {
                                     // WAITING TICKET
                                     if (status_bloc.val() === object.params.waiting && object.params.use_waiting) {
-                                        $("#moreticket_waiting_ticket").css({'display': 'block'});
+                                        $("#moreticket_waiting_ticket").css({'display': ''});
                                     } else {
                                         $("#moreticket_waiting_ticket").css({'display': 'none'});
                                     }
@@ -127,7 +128,7 @@
                                     status_bloc.change(function () {
                                         // WAITING TICKET
                                         if (status_bloc.val() == object.params.waiting && object.params.use_waiting) {
-                                            $("#moreticket_waiting_ticket").css({'display': 'block'});
+                                            $("#moreticket_waiting_ticket").css({'display': ''});
                                         } else {
                                             $("#moreticket_waiting_ticket").css({'display': 'none'});
                                         }
@@ -185,12 +186,13 @@
 
                             if (status_bloc != undefined && status_bloc.length != 0) {
                                 status_bloc.parent().append(requester);
+                                $("#moreticket_waiting_ticket").insertAfter(status_bloc.closest('.form-field'));
 
                                 // ON DISPLAY : Display or hide waiting type
                                 if ($("#moreticket_waiting_ticket") != undefined) {
                                     // WAITING TICKET
                                     if (status_bloc.val() == object.params.waiting) {
-                                        $("#moreticket_waiting_ticket").css({'display': 'block'});
+                                        $("#moreticket_waiting_ticket").css({'display': ''});
                                     } else {
                                         $("#moreticket_waiting_ticket").css({'display': 'none'});
                                     }
@@ -199,7 +201,7 @@
                                     status_bloc.change(function () {
                                         // WAITING TICKET
                                         if (status_bloc.val() == object.params.waiting) {
-                                            $("#moreticket_waiting_ticket").css({'display': 'block'});
+                                            $("#moreticket_waiting_ticket").css({'display': ''});
                                         } else {
                                             $("#moreticket_waiting_ticket").css({'display': 'none'});
                                         }
