@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 09:01+0000\n"
+"POT-Creation-Date: 2026-12-03 13:42+0000\n"
 "PO-Revision-Date: 2020-11-02 16:11+0000\n"
 "Last-Translator: Daisuke INOUE, 2026\n"
 "Language-Team: Japanese (Japan) (https://app.transifex.com/infotelGLPI/teams/"
@@ -37,7 +37,7 @@ msgstr "%1$s が終了情報を削除"
 msgid "%1$s updated closing informations"
 msgstr "%1$s が終了情報を更新"
 
-#: src/WaitingTicket.php:1131
+#: src/WaitingTicket.php:1101
 #, php-format
 msgid "%s duplicates deleted"
 msgstr "%s 件の重複を削除しました"
@@ -94,7 +94,7 @@ msgstr "期間"
 msgid "Duration is mandatory"
 msgstr "期間は必須です"
 
-#: src/WaitingTicket.php:1020
+#: src/WaitingTicket.php:990
 msgid "End of standby ticket"
 msgstr "準備チケットの終了"
 
@@ -123,7 +123,7 @@ msgstr "チケット拡張"
 msgid "Please activate the plugin"
 msgstr "プラグインを有効にしてください"
 
-#: src/WaitingTicket.php:163 src/WaitingTicket.php:481 ⁨standard input⁩:66
+#: src/WaitingTicket.php:163 src/WaitingTicket.php:451 ⁨standard input⁩:90
 msgid "Postponement date"
 msgstr "再開予定日"
 
@@ -135,7 +135,7 @@ msgstr "再開予定日は現在日付より未来に設定してください"
 msgid "Postponement date is mandatory"
 msgstr "再開予定日は必須"
 
-#: src/WaitingTicket.php:167 src/WaitingTicket.php:476 ⁨standard input⁩:53
+#: src/WaitingTicket.php:167 src/WaitingTicket.php:446 ⁨standard input⁩:71
 msgid "Reason"
 msgstr "理由"
 
@@ -156,11 +156,11 @@ msgstr "解決の型は必須"
 msgid "Status used to display solution block"
 msgstr "解決ブロックを表示するのに利用する状態"
 
-#: src/WaitingTicket.php:475
+#: src/WaitingTicket.php:445
 msgid "Suspension date"
 msgstr "中断日"
 
-#: src/WaitingTicket.php:482
+#: src/WaitingTicket.php:452
 msgid "Suspension end date"
 msgstr "実再開日"
 
@@ -249,7 +249,7 @@ msgstr[0] "保留チケット"
 msgid "Waiting ticket cannot be saved"
 msgstr "保留チケットを保存できません"
 
-#: src/WaitingTicket.php:972
+#: src/WaitingTicket.php:942
 msgid "Waiting ticket exceedeed"
 msgstr "チケットの保留を延長"
 

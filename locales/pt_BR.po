@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GLPI - MoreTicket plugin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 09:01+0000\n"
+"POT-Creation-Date: 2026-12-03 13:42+0000\n"
 "PO-Revision-Date: 2020-11-02 16:11+0000\n"
 "Last-Translator: Pedro Alves, 2024\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/infotelGLPI/"
@@ -42,7 +42,7 @@ msgstr "%1$s apagadas às informações de fechamento"
 msgid "%1$s updated closing informations"
 msgstr "%1$s atualizadas informações de fechamento"
 
-#: src/WaitingTicket.php:1131
+#: src/WaitingTicket.php:1101
 #, php-format
 msgid "%s duplicates deleted"
 msgstr ""
@@ -101,7 +101,7 @@ msgstr ""
 msgid "Duration is mandatory"
 msgstr ""
 
-#: src/WaitingTicket.php:1020
+#: src/WaitingTicket.php:990
 msgid "End of standby ticket"
 msgstr "Fim do chamado pendente"
 
@@ -132,7 +132,7 @@ msgstr "Mais Chamados"
 msgid "Please activate the plugin"
 msgstr "Por favor ative o plugin"
 
-#: src/WaitingTicket.php:163 src/WaitingTicket.php:481 ⁨standard input⁩:66
+#: src/WaitingTicket.php:163 src/WaitingTicket.php:451 ⁨standard input⁩:90
 msgid "Postponement date"
 msgstr "Prorrogar para a data"
 
@@ -144,7 +144,7 @@ msgstr "Data da prorrogação é inferior a data de hoje"
 msgid "Postponement date is mandatory"
 msgstr "Data de prorrogação é obrigatório"
 
-#: src/WaitingTicket.php:167 src/WaitingTicket.php:476 ⁨standard input⁩:53
+#: src/WaitingTicket.php:167 src/WaitingTicket.php:446 ⁨standard input⁩:71
 msgid "Reason"
 msgstr "Motivo"
 
@@ -165,11 +165,11 @@ msgstr "Tipo de solução é obrigatório"
 msgid "Status used to display solution block"
 msgstr "Status usado para exibir o bloco de solução"
 
-#: src/WaitingTicket.php:475
+#: src/WaitingTicket.php:445
 msgid "Suspension date"
 msgstr "Data da suspensão "
 
-#: src/WaitingTicket.php:482
+#: src/WaitingTicket.php:452
 msgid "Suspension end date"
 msgstr "Data fim da suspensão "
 
@@ -261,7 +261,7 @@ msgstr[2] "Chamados Aguardando"
 msgid "Waiting ticket cannot be saved"
 msgstr "Chamado em espera não pode ser salvo"
 
-#: src/WaitingTicket.php:972
+#: src/WaitingTicket.php:942
 msgid "Waiting ticket exceedeed"
 msgstr "Chamado pendente excedido"
 

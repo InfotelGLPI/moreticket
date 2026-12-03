@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GLPI - MoreTicket plugin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 09:01+0000\n"
+"POT-Creation-Date: 2026-12-03 13:42+0000\n"
 "PO-Revision-Date: 2020-11-02 16:11+0000\n"
 "Last-Translator: Michael Schieferer, 2023\n"
 "Language-Team: German (Germany) (https://app.transifex.com/infotelGLPI/teams/"
@@ -37,7 +37,7 @@ msgstr "%1$s löschte Infos zum Schließen"
 msgid "%1$s updated closing informations"
 msgstr "%1$s aktualisierte Infos zum Schließen"
 
-#: src/WaitingTicket.php:1131
+#: src/WaitingTicket.php:1101
 #, php-format
 msgid "%s duplicates deleted"
 msgstr ""
@@ -95,7 +95,7 @@ msgstr ""
 msgid "Duration is mandatory"
 msgstr ""
 
-#: src/WaitingTicket.php:1020
+#: src/WaitingTicket.php:990
 msgid "End of standby ticket"
 msgstr "Ende des Standby-Tickets"
 
@@ -125,7 +125,7 @@ msgstr "More Ticket"
 msgid "Please activate the plugin"
 msgstr "Bitte das Plugin aktivieren"
 
-#: src/WaitingTicket.php:163 src/WaitingTicket.php:481 ⁨standard input⁩:66
+#: src/WaitingTicket.php:163 src/WaitingTicket.php:451 ⁨standard input⁩:90
 msgid "Postponement date"
 msgstr "Verschiebungsdatum"
 
@@ -137,7 +137,7 @@ msgstr "Verschiebungsdatum liegt vor dem heutigen Datum"
 msgid "Postponement date is mandatory"
 msgstr "Verschiebungsdatum ist verpflichtend"
 
-#: src/WaitingTicket.php:167 src/WaitingTicket.php:476 ⁨standard input⁩:53
+#: src/WaitingTicket.php:167 src/WaitingTicket.php:446 ⁨standard input⁩:71
 msgid "Reason"
 msgstr "Grund"
 
@@ -158,11 +158,11 @@ msgstr "Lösungstyp ist verpflichtend"
 msgid "Status used to display solution block"
 msgstr "Verwendeter Status zur Anzeige im Lösungsblock"
 
-#: src/WaitingTicket.php:475
+#: src/WaitingTicket.php:445
 msgid "Suspension date"
 msgstr "Datum der Ticketsperrung"
 
-#: src/WaitingTicket.php:482
+#: src/WaitingTicket.php:452
 msgid "Suspension end date"
 msgstr "Ende der Ticketsperrung"
 
@@ -253,7 +253,7 @@ msgstr[1] "Ticket in Warteposition"
 msgid "Waiting ticket cannot be saved"
 msgstr "Wartezeit kann nicht gespeichert werden"
 
-#: src/WaitingTicket.php:972
+#: src/WaitingTicket.php:942
 msgid "Waiting ticket exceedeed"
 msgstr "Warteticket überschritten"
 

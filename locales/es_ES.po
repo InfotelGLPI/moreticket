@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: GLPI - MoreTicket plugin\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 09:01+0000\n"
+"POT-Creation-Date: 2026-12-03 13:42+0000\n"
 "PO-Revision-Date: 2020-11-02 16:11+0000\n"
 "Last-Translator: FranciscoFJ <dev-ooo@satel-sa.com>, 2022\n"
 "Language-Team: Spanish (Spain) (https://www.transifex.com/infotelGLPI/teams/"
@@ -39,7 +39,7 @@ msgstr "%1$sinformaciones del cierre apagadas"
 msgid "%1$s updated closing informations"
 msgstr "%1$sactualizaciones del cierre de la petición"
 
-#: src/WaitingTicket.php:1131
+#: src/WaitingTicket.php:1101
 #, php-format
 msgid "%s duplicates deleted"
 msgstr ""
@@ -98,7 +98,7 @@ msgstr ""
 msgid "Duration is mandatory"
 msgstr ""
 
-#: src/WaitingTicket.php:1020
+#: src/WaitingTicket.php:990
 msgid "End of standby ticket"
 msgstr ""
 
@@ -129,7 +129,7 @@ msgstr "Más peticiones"
 msgid "Please activate the plugin"
 msgstr "Por favor active el complemento"
 
-#: src/WaitingTicket.php:163 src/WaitingTicket.php:481 ⁨standard input⁩:66
+#: src/WaitingTicket.php:163 src/WaitingTicket.php:451 ⁨standard input⁩:90
 msgid "Postponement date"
 msgstr ""
 
@@ -141,7 +141,7 @@ msgstr ""
 msgid "Postponement date is mandatory"
 msgstr ""
 
-#: src/WaitingTicket.php:167 src/WaitingTicket.php:476 ⁨standard input⁩:53
+#: src/WaitingTicket.php:167 src/WaitingTicket.php:446 ⁨standard input⁩:71
 msgid "Reason"
 msgstr ""
 
@@ -162,11 +162,11 @@ msgstr "Tipo de solución es obligatorio"
 msgid "Status used to display solution block"
 msgstr "Estado utilizado para mostrar el bloque de solución"
 
-#: src/WaitingTicket.php:475
+#: src/WaitingTicket.php:445
 msgid "Suspension date"
 msgstr ""
 
-#: src/WaitingTicket.php:482
+#: src/WaitingTicket.php:452
 msgid "Suspension end date"
 msgstr ""
 
@@ -260,7 +260,7 @@ msgstr[2] ""
 msgid "Waiting ticket cannot be saved"
 msgstr ""
 
-#: src/WaitingTicket.php:972
+#: src/WaitingTicket.php:942
 msgid "Waiting ticket exceedeed"
 msgstr ""
 

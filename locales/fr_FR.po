@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 09:01+0000\n"
+"POT-Creation-Date: 2026-12-03 13:42+0000\n"
 "PO-Revision-Date: 2020-11-02 16:11+0000\n"
 "Last-Translator: Xavier CAILLAUD <thetsmr@gmail.com>, 2026\n"
 "Language-Team: French (France) (https://app.transifex.com/infotelGLPI/teams/"
@@ -38,7 +38,7 @@ msgstr "%1$s a supprimé des informations de clôture"
 msgid "%1$s updated closing informations"
 msgstr "%1$s a mis à jour des informations de clôture"
 
-#: src/WaitingTicket.php:1131
+#: src/WaitingTicket.php:1101
 #, php-format
 msgid "%s duplicates deleted"
 msgstr "%s doublons supprimés"
@@ -100,7 +100,7 @@ msgstr "Durée"
 msgid "Duration is mandatory"
 msgstr "La durée est obligatoire"
 
-#: src/WaitingTicket.php:1020
+#: src/WaitingTicket.php:990
 msgid "End of standby ticket"
 msgstr "Fin de la mise en attente"
 
@@ -131,7 +131,7 @@ msgstr "More ticket"
 msgid "Please activate the plugin"
 msgstr "Merci d'activer le plugin"
 
-#: src/WaitingTicket.php:163 src/WaitingTicket.php:481 ⁨standard input⁩:66
+#: src/WaitingTicket.php:163 src/WaitingTicket.php:451 ⁨standard input⁩:90
 msgid "Postponement date"
 msgstr "Date de report"
 
@@ -143,7 +143,7 @@ msgstr "La date de report est inférieure à aujourd'hui"
 msgid "Postponement date is mandatory"
 msgstr "La date de report est obligatoire"
 
-#: src/WaitingTicket.php:167 src/WaitingTicket.php:476 ⁨standard input⁩:53
+#: src/WaitingTicket.php:167 src/WaitingTicket.php:446 ⁨standard input⁩:71
 msgid "Reason"
 msgstr "Raison"
 
@@ -164,11 +164,11 @@ msgstr "Le type de solution est obligatoire"
 msgid "Status used to display solution block"
 msgstr "Statuts utilisés pour afficher le bloc de solution"
 
-#: src/WaitingTicket.php:475
+#: src/WaitingTicket.php:445
 msgid "Suspension date"
 msgstr "Date de mise en attente"
 
-#: src/WaitingTicket.php:482
+#: src/WaitingTicket.php:452
 msgid "Suspension end date"
 msgstr "Date de fin de mise en attente"
 
@@ -263,7 +263,7 @@ msgstr[2] "Tickets en attente"
 msgid "Waiting ticket cannot be saved"
 msgstr "La mise en attente du ticket n'a pas été sauvegardée"
 
-#: src/WaitingTicket.php:972
+#: src/WaitingTicket.php:942
 msgid "Waiting ticket exceedeed"
 msgstr "Temps d'attente dépassé"
 
