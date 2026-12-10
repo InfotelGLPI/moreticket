@@ -39,7 +39,7 @@ use GlpiPlugin\Moreticket\TicketTask;
 use GlpiPlugin\Moreticket\WaitingTicket;
 use GlpiPlugin\Moreticket\UrgencyTicket;
 
-define('PLUGIN_MORETICKET_VERSION', '1.9.0');
+define('PLUGIN_MORETICKET_VERSION', '1.9.1');
 
 global $CFG_GLPI;
 
