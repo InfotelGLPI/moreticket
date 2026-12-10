@@ -38,7 +38,7 @@ use GlpiPlugin\Moreticket\TicketFollowup;
 use GlpiPlugin\Moreticket\TicketTask;
 use GlpiPlugin\Moreticket\WaitingTicket;
 
-define('PLUGIN_MORETICKET_VERSION', '1.8.14');
+define('PLUGIN_MORETICKET_VERSION', '1.8.15');
 
 global $CFG_GLPI;
 
